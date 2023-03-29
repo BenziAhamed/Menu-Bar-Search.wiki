@@ -1,5 +1,3 @@
-# Per app search customization
-
 
 In addition to the workflow user configurations (v2.0 and above) that you can tweak to modify global behaviour, you can control app-level search settings.
 
